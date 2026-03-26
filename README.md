@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="public/images/expensive_hero_1774524672252.png" alt="Atelier Noir Hero" width="100%" />
 
-## Getting Started
+  <h1>𝗔𝗧𝗘𝗟𝗜𝗘𝗥 𝗡𝗢𝗜𝗥</h1>
+  <p><em>The Digital Curator</em></p>
 
-First, run the development server:
+  <p>
+    <img src="https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js" alt="Next.js" />
+    <img src="https://img.shields.io/badge/React-18.0-black?style=for-the-badge&logo=react" alt="React" />
+    <img src="https://img.shields.io/badge/Prisma-ORM-black?style=for-the-badge&logo=prisma" alt="Prisma" />
+    <img src="https://img.shields.io/badge/TypeScript-Ready-black?style=for-the-badge&logo=typescript" alt="TypeScript" />
+  </p>
+</div>
 
+<br />
+
+## ✦ The Concept
+
+**Atelier Noir** is an ultra-premium, architectural fashion e-commerce platform. Built as a world-class portfolio piece, it defies standard generic web layouts by introducing a "Cashmere & Alabaster" aesthetic. It emphasizes structured absence (whitespace), massive editorial typography, and physics-based fluid animations.
+
+It's not just a website—it's an *exhibition*.
+
+---
+
+## 🔥 Elite Features
+
+- **Cinematic Experience** <br/> GSAP and Framer Motion power incredibly smooth, physics-based scroll and reveal animations that feel native and deeply immersive.
+- **Architectural UI/UX** <br/> Stripped of unnecessary borders and cards. Relies on negative space, asymmetrical editorial layouts, and high-end typography (`Inter` & `Playfair Display`).
+- **Next-Gen Performance** <br/> Fully optimized with Next.js `next/image` and `next/font`. Zero cumulative layout shift.
+- **Magnetic Interactions** <br/> Custom cursor logic and magnetic buttons providing a tactile, Awwwards-winning feel to mundane interactions.
+- **Full E-commerce Architecture** <br/> Integrated with Prisma ORM for seamless data management of products, collections, and user orders.
+
+---
+
+## 📸 Exhibition Gallery
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="public/images/leather_boots_1774525648129.png" alt="Concept Store" />
+    </td>
+    <td width="50%">
+      <img src="public/images/expensive_featured_1774524688059.png" alt="Product Layout" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Technical Stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Frontend library:** React 18
+- **Styling:** Vanilla CSS (CSS Variables + Scoped Themes)
+- **Database / ORM:** SQLite / Prisma ORM
+- **Animations:** GSAP & Lenis (Smooth Scroll)
+- **Authentication:** NextAuth.js
+
+---
+
+## 🚀 Local Installation
+
+Experience the platform on your own local environment. 
+
+### 1. Clone the repository
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/abhishekascodes/Ecommerce-V1.git
+cd Ecommerce-V1
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 3. Initialize the Database
+```bash
+# Push the schema to the SQLite db
+npx prisma db push
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Seed the database with high-end placeholder products 
+npm run prisma db seed
+```
 
-## Learn More
+### 4. Run the Exhibition
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) to view the project.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🧾 License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project is open-source and available under the MIT License. Feel free to use the code to study Next.js optimizations and premium UI/UX implementations.
 
-## Deploy on Vercel
+<br />
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+<div align="center">
+  <sub>Built with precision by <strong>Abhishek</strong>.</sub>
+</div>
