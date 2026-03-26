@@ -1,0 +1,167 @@
+
+:root {
+  /* Cashmere & Alabaster Palette */
+  --background: #FCFBF9; /* Alabaster White */
+  --surface: #F5F4F1; /* Cashmere Cream */
+  --surface-low: #EFECE7; 
+  --surface-high: #EBE7E0;
+  --surface-highest: #E5DFD6;
+  
+  --primary: #1A1A1A; /* Stark Black for extreme contrast */
+  --primary-dim: #333333;
+  --secondary: #9B8E7E; /* Soft Champagne / Taupe */
+  --secondary-dim: #847666;
+  
+  --on-surface: #101010; /* Almost Black but slightly softer */
+  --on-surface-variant: #6A6A6A; /* Elegant grey for subtle text */
+  --on-secondary: #FCFBF9;
+}
+
+body {
+  color: var(--on-surface);
+  background: var(--background);
+  font-family: var(--font-inter), sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Hide scrollbar for extreme aesthetic, Lenis handles scroll visually */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Extreme Typography Scale (Editorial / Magazine Style) */
+h1, h2, h3, h4, h5, h6, .editorial-text {
+  font-family: var(--font-playfair), serif;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+
+.display-xl { 
+  font-size: clamp(2.5rem, 6vw, 6.5rem); 
+  line-height: 0.9; 
+  letter-spacing: -0.05em; 
+  text-transform: uppercase;
+}
+.display-lg { 
+  font-size: clamp(1.75rem, 4vw, 3.75rem); 
+  line-height: 1; 
+}
+.headline-lg { 
+  font-size: clamp(1.25rem, 2.5vw, 2.25rem); 
+  line-height: 1.1; 
+  font-weight: 400;
+}
+.title-md { 
+  font-size: 1rem; 
+  letter-spacing: -0.01em; 
+  font-weight: 300;
+}
+.label-md { 
+  font-size: 0.75rem; 
+  letter-spacing: 0.05em; 
+  text-transform: uppercase; 
+  font-weight: 500; 
+}
+
+/* Glass & Transparency */
+.glass {
+  background: rgba(252, 251, 249, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+/* Magnetic / Premium Buttons */
+.btn-primary {
+  background: var(--primary);
+  color: var(--background);
+  padding: 1rem 2.5rem;
+  border-radius: 0; /* Square edges for raw aesthetic */
+  border: 1px solid var(--primary);
+  cursor: none; /* Let custom cursor handle it */
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 400;
+  font-size: 0.825rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: var(--background);
+  transition: top 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  z-index: 1;
+}
+
+.btn-primary:hover::after {
+  top: 0;
+}
+
+.btn-primary > * {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-primary:hover {
+  color: var(--primary);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--on-surface);
+  padding: 1rem 2rem;
+  border: 1px solid rgba(16, 16, 16, 0.2);
+  border-radius: 50px;
+  cursor: none;
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 400;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: var(--on-surface);
+  background: var(--surface-low);
+}
+
+/* Hyper-refined Product Images */
+.product-image-container {
+  overflow: hidden;
+  position: relative;
+  background: var(--surface);
+}
+
+.product-image-container img {
+  transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1), filter 0.8s ease;
+  will-change: transform;
+}
+
+.product-card:hover .product-image-container img {
+  transform: scale(1.05);
+  filter: saturate(1.1) contrast(1.05); /* Very subtle pop */
+}
+
+/* Reset */
+* { box-sizing: border-box; cursor: none !important; }
+a { color: inherit; text-decoration: none; cursor: none !important; }
+button { cursor: none !important; }
+
+/* Selection */
+::selection {
+  background: var(--secondary);
+  color: var(--background);
+}
