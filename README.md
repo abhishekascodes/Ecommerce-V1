@@ -94,8 +94,18 @@ Open [http://localhost:3000](http://localhost:3000) to view the project.
 
 This project is open-source and available under the MIT License. Feel free to use the code to study Next.js optimizations and premium UI/UX implementations.
 
+---
+
+## 👤 The Architect
+
+**Abhishek**  
+A frontend engineer obsessed with crafting ultra-premium, physics-driven web experiences.  
+
+🔗 **GitHub:** [@abhishekascodes](https://github.com/abhishekascodes)  
+🎨 **Portfolio:** [Atelier Noir](#) (This Project)
+
 <br />
 
 <div align="center">
-  <sub>Built with precision by <strong>Abhishek</strong>.</sub>
+  <sub>Built with absolute precision by <strong>Abhishek</strong>.</sub>
 </div>
